@@ -30,6 +30,3 @@ Trong `src/report.js`, hoàn thành `countOverdueByAssignee(tasks, now)`: từ c
 
 Trong `src/tasks.js`, hoàn thành `renameTask(list, id, newTitle)`: kiểm tra `newTitle` là chuỗi không rỗng sau trim, dài tối đa 60 ký tự sau trim, báo đúng từng thông báo lỗi; nếu không có mã việc thì báo `Không có việc ${id}`; nếu hợp lệ trả danh sách mới, chỉ đổi `title` của việc có mã và giữ nguyên mọi trường khác cùng danh sách gốc.
 
-### Lượt 4
-
-Yêu cầu người dùng: “haonf thành phần còn lại cho tôi”.
